@@ -13,7 +13,7 @@ A fun web app that generates random facility complaints for site leader Lukas to
 
 ## Demo
 
-🔗 [Live Demo](https://YOUR_USERNAME.github.io/site-leader-complaints/)
+🔗 [Live Demo](https://michaelmarth.github.io/site-leader-complaints/)
 
 ## Local Development
 
