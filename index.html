@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Leader Complaint Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="spectrum-heading">Site Leader Complaint Generator</h1>
+            <p class="spectrum-body">For: Lukas</p>
+        </header>
+
+        <main class="complaint-section">
+            <div class="complaint-card">
+                <div class="complaint-icon">⚠️</div>
+                <div class="complaint-content">
+                    <h2 class="complaint-title">New Complaint</h2>
+                    <p id="complaint-text" class="complaint-text">Click the button below to generate a complaint</p>
+                </div>
+            </div>
+
+            <div class="button-container">
+                <button id="generate-btn" class="spectrum-button spectrum-button--cta">
+                    Generate Complaint
+                </button>
+            </div>
+
+            <div class="stats">
+                <span class="stat-label">Complaint #<span id="complaint-count">0</span></span>
+            </div>
+        </main>
+
+        <footer>
+            <p class="spectrum-body-small">Remember: Every complaint is an opportunity to improve! 💪</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
